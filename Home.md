@@ -2,4 +2,4 @@
 
 A simple tool for planning projects.
 
-## [Minimum Viable Product](MinimumViableProduct.html)
+## [Minimum Viable Product](Minimum--Viable--Product.html)
